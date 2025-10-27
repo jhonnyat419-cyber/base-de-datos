@@ -1,0 +1,106 @@
+/* style.css - Diseño moderno y agradable */
+:root{
+    --bg: #f5f8fb;
+    --card: #ffffff;
+    --accent: #2a9df4;
+    --muted: #6b7280;
+    --radius: 10px;
+    --shadow: 0 6px 18px rgba(31,41,55,0.08);
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+body{
+    background: var(--bg);
+    margin:0;
+    padding:0;
+    color:#111827;
+}
+
+.topbar{
+    background: linear-gradient(90deg, #ffffff, #f0f6ff);
+    padding: 18px 24px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow: var(--shadow);
+}
+.topbar h1{ margin:0; font-size:18px; }
+.topbar .small{ margin-right:12px; color:var(--muted); font-size:14px; }
+
+.container{
+    max-width:1100px;
+    margin:28px auto;
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:18px;
+    padding:0 16px;
+}
+
+.card{
+    background: var(--card);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding:18px;
+}
+
+.centered-card{
+    max-width:460px;
+    margin:60px auto;
+    background:var(--card);
+    padding:20px;
+    border-radius:12px;
+    box-shadow:var(--shadow);
+    text-align:center;
+}
+
+h2{ margin-top:0; color:#0b2546; }
+
+.form, .form-grid{ display:flex; flex-direction:column; gap:10px; }
+.form-grid{ grid-template-columns: 1fr 1fr; display:grid; }
+
+input[type="text"], input[type="email"], input[type="password"]{
+    padding:10px 12px;
+    border:1px solid #e6eef9;
+    border-radius:8px;
+    outline:none;
+    font-size:14px;
+}
+
+.btn{
+    background:var(--accent);
+    color:white;
+    border:none;
+    padding:10px 14px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+}
+.btn:hover{ opacity:0.95; transform: translateY(-1px); }
+
+.btn-ghost{
+    background:transparent;
+    border:1px solid #dbeafe;
+    color:var(--accent);
+    padding:8px 12px;
+    border-radius:8px;
+    text-decoration:none;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:14px;
+}
+thead th{
+    text-align:left;
+    padding:10px;
+    background:linear-gradient(90deg, rgba(42,157,244,0.06), rgba(42,157,244,0.02));
+}
+tbody td, tbody th{
+    padding:10px;
+    border-bottom:1px solid #f1f5f9;
+}
+.table-wrap{ overflow:auto; }
+
+.error{ color:#b91c1c; margin-top:8px; }
+.link{ color:var(--accent); text-decoration:none; font-weight:600; }
